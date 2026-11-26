@@ -8,6 +8,8 @@ Two issuer-linked JPMD contracts were read at finalized blocks using two provide
 
 ## Verify
 
+Final read-only audit: `python3 research/final_audit.py local` checks exact transaction inputs, senders, revert selectors, events and state, including six synthetic in-memory evidence mutations. `python3 research/final_audit.py public --live` rechecks both public networks, reports unavailable endpoints and requires two matching providers per chain with no observed mismatch. Original provider identities remain in the original captures. No Docker required.
+
 From this repository, run `python3 research/verify.py` for archived receipt and response consistency. Run `python3 research/verify.py --live` for fresh read-only historical-block RPC checks on both public networks. This does not authenticate local receipts against a public chain. Provider history availability may change.
 
 To reproduce the local experiment, use a separate copy (the script creates new evidence):

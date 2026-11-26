@@ -1,0 +1,22 @@
+ARCHIVED LOCAL CONTRACT TEST | NOT LIVE CHAIN AUTHENTICATION
+issuer mint               status=1 supply=1000 A=1000 B=  0 PASS
+customer transfer         status=1 supply=1000 A= 750 B=250 PASS
+unauthorized mint         status=0 supply=1000 A= 750 B=250 PASS
+unauthorized burn         status=0 supply=1000 A= 750 B=250 PASS
+insufficient balance      status=0 supply=1000 A= 750 B=250 PASS
+frozen node transfer      status=0 supply=1000 A= 750 B=250 PASS
+issuer burn               status=1 supply= 900 A= 750 B=150 PASS
+7/7 receipt, calldata, sender, revert and state checks passed
+6/6 synthetic evidence mutations detected (in memory only)
+FINAL: 750 + 150 = 900 simulated units
+Base | block 62,610,342 | JPMD | decimals 2
+  SAVED_RESPONSES_MATCH (two original endpoints)
+  MATCH mainnet.base.org 
+  MATCH base-rpc.publicnode.com 
+  LIVE_PINNED_BLOCK_PASS (2 endpoints matched)
+Ethereum | block 26,500,733 | JPMD | decimals 2
+  SAVED_RESPONSES_MATCH (two original endpoints)
+  UNAVAILABLE ethereum-rpc.publicnode.com HTTP Error 403: Forbidden
+  MATCH eth.drpc.org 
+  MATCH eth-mainnet.public.blastapi.io 
+  LIVE_PINNED_BLOCK_PASS (2 endpoints matched)
