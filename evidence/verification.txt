@@ -1,0 +1,10 @@
+issuer mint               receipt=1 supply=1000 A=1000 B=   0 PASS
+customer transfer         receipt=1 supply=1000 A= 750 B= 250 PASS
+unauthorized mint         receipt=0 supply=1000 A= 750 B= 250 PASS
+unauthorized burn         receipt=0 supply=1000 A= 750 B= 250 PASS
+insufficient balance      receipt=0 supply=1000 A= 750 B= 250 PASS
+frozen node transfer      receipt=0 supply=1000 A= 750 B= 250 PASS
+issuer burn               receipt=1 supply= 900 A= 750 B= 150 PASS
+LOCAL_SAVED_RECEIPT_STATE_CONSISTENCY_PASS (not live chain authentication)
+Ethereum   block=26500733 JPMD decimals=2 two providers LIVE_PINNED_BLOCK_PASS
+Base       block=62610342 JPMD decimals=2 two providers LIVE_PINNED_BLOCK_PASS

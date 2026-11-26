@@ -1,0 +1,27 @@
+This version of µWS is not compatible with your Node.js build:
+
+Error: Cannot find module '../binaries/uws_linux_x64_127.node'
+Require stack:
+- /mnt/e/Rayls-Nov-Week4/research/node_modules/ganache/node_modules/@trufflesuite/uws-js-unofficial/src/uws.js
+- /mnt/e/Rayls-Nov-Week4/research/node_modules/ganache/dist/node/core.js
+Falling back to a NodeJS implementation; performance may be degraded.
+
+
+issuer mint 0x1 1000.0 1000.0 0.0
+customer transfer 0x1 1000.0 750.0 250.0
+unauthorized mint 0x0 1000.0 750.0 250.0
+unauthorized burn 0x0 1000.0 750.0 250.0
+insufficient balance 0x0 1000.0 750.0 250.0
+frozen node transfer 0x0 1000.0 750.0 250.0
+issuer burn 0x1 900.0 750.0 150.0
+LOCAL_LIFECYCLE_PASS 7
+issuer mint               receipt=1 supply=1000 A=1000 B=   0 PASS
+customer transfer         receipt=1 supply=1000 A= 750 B= 250 PASS
+unauthorized mint         receipt=0 supply=1000 A= 750 B= 250 PASS
+unauthorized burn         receipt=0 supply=1000 A= 750 B= 250 PASS
+insufficient balance      receipt=0 supply=1000 A= 750 B= 250 PASS
+frozen node transfer      receipt=0 supply=1000 A= 750 B= 250 PASS
+issuer burn               receipt=1 supply= 900 A= 750 B= 150 PASS
+LOCAL_SAVED_RECEIPT_STATE_CONSISTENCY_PASS (not live chain authentication)
+Base       block=62610342 JPMD decimals=2 two providers SAVED_RESPONSES_MATCH
+Ethereum   block=26500733 JPMD decimals=2 two providers SAVED_RESPONSES_MATCH
