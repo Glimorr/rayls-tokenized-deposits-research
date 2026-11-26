@@ -16,13 +16,13 @@ for x,title,lines,accent in [(60,'Public chains',['Base and Ethereum','JPM Coin'
  for i,line in enumerate(lines):body+=txt(x+26,345+62*i,line,27)
 body+=txt(60,680,'Canton: HSBC / Uber delivery-versus-payment pilot (30 Oct 2026).',30,'#eae7f5')
 draw('01-architectures','How banks record digital deposits','Different infrastructure choices; different asset rules.',body,'Sources: issuer announcements, Rayls documentation • 26 Nov 2026')
-rows=[('J.P. Morgan','Base / Ethereum','Live institutional offering'),('Citi','Citi private blockchain','Commercial service'),('HSBC','Canton','Specific settlement pilot'),('Rayls','Sovereign','Documented capability; Drex evaluated')]
+rows=[('J.P. Morgan','Base / Ethereum','Live institutional offering'),('Citi','Citi private blockchain','Commercial service'),('HSBC','Canton','Specific settlement pilot'),('Rayls','Sovereign','Documented; Drex pilot evaluated')]
 body=rect(60,185,1320,520)
 for x,label in [(86,'Institution'),(480,'Network'),(910,'Status')]:body+=txt(x,245,label,28,'#d4e943',700)
 for i,row in enumerate(rows):
  y=320+i*98
  body+=f'<path d="M85 {y-48}H1355" stroke="#635b7d" opacity=".6"/>'
- for x,label in zip([86,480,910],row):body+=txt(x,y,label,25)
+ for x,label in zip([86,480,910],row):body+=txt(x,y,label,22 if x==910 else 25)
 draw('02-adoption','Institutional deposit examples','Selected documented cases, not a market-share ranking.',body,'Status as of 26 Nov 2026 • Source links in the research repository')
 body=''
 for x,title,block,addr in [(60,'Base','62,610,342','0x7e0a…6b82'),(735,'Ethereum','26,500,733','0xb290…73A3')]:
